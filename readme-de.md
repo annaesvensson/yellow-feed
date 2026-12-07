@@ -1,6 +1,6 @@
 # Feed 1.0.3
 
-Feed mit letzten Änderungen. Entwickelt von Anna Svensson.
+Feed mit letzten Änderungen. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

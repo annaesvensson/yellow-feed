@@ -1,6 +1,6 @@
 # Feed 1.0.3
 
-Feed med senaste ändringarna. Utvecklad av Anna Svensson.
+Feed med senaste ändringarna. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
