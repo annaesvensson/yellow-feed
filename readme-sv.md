@@ -106,5 +106,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 Följande filer kan anpassas:
 
 `system/layouts/feed.html` = layoutfil för mänskligt läsbar feed  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
