@@ -18,7 +18,7 @@ Om du inte vill att en sida ska synas, ställ in `Status: unlisted` i [sidinstä
 
 Om du inte vill lista hela webbplatsen i feeden, kan du använda olika filter för att anpassa feeden. Filtret `author:` visar sidor av en specifik författare. Filtret `language:` visar sidor på ett specifikt språk. Filtret `tag:` visar sidor med en specifik tagg. Filtret `folder:` visar sidor i en specifik mapp. Du kan också ändra typen av feed i inställningarna. För att skapa en bloggfeed öppna filen `system/extensions/yellow-system.ini` och ändra `FeedRecentChanges: blog`. För att skapa en wikifeed öppna filen `system/extensions/yellow-system.ini` och ändra `FeedRecentChanges: wiki, wiki-start`.
 
-Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för maskinläsbar flöde kan anpassas i filen `system/layouts/feed.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://datenstrom.se/sv/yellow/help/how-to-customise-html-and-css).
+Du kan anpassa utseendet på din webbplats med HTML och CSS. HTML för maskinläsbar flöde kan anpassas i filen `system/layouts/feed.html`, CSS kan anpassas i det aktuella temat. [Läs mer om HTML och CSS](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#hur-man-anpassar-html-och-css).
 
 ## Exempel
 
@@ -47,8 +47,8 @@ Innehållsfil med länk till feed, av en specifik författare:
     esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt 
     in culpa qui officia deserunt mollit anim id est laborum.
 
-    [Se senaste ändringarna av Datenstrom](/feed/author:datenstrom/). 
-    [RSS feed för Datenstrom](/feed/author:datenstrom/page:feed.xml).
+    [Se senaste ändringarna av Anna Svensson](/feed/author:anna-svensson/). 
+    [RSS feed för Anna Svensson](/feed/author:anna-svensson/page:feed.xml).
 
 Innehållsfil med länk till feed, med en specifik tagg:
 

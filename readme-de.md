@@ -18,7 +18,7 @@ Falls du nicht willst dass eine Seite sichtbar ist, kannst du `Status: unlisted`
 
 Falls du nicht die gesamte Webseite im Feed auflisten willst, kannst du unterschiedliche Filter benutzen um den Feed anzupassen. Der Filter `author:` zeigt Seiten von einem bestimmten Autor. Der Filter `language:` zeigt Seiten in einer bestimmten Sprache. Der Filter `tag:` zeigt Seiten mit einem bestimmten Tag. Der Filter `folder:` zeigt Seiten in einem bestimmten Verzeichnis. Du kannst auch die Art des Feeds in den Einstellungen ändern. Um einen Blog-Feed zu machen, öffne die Datei `system/extensions/yellow-system.ini` und ändere `FeedRecentChanges: blog`. Um einen Wiki-Feed zu machen, öffne die Datei `system/extensions/yellow-system.ini` und ändere `FeedRecentChanges: wiki, wiki-start`. 
 
-Du kannst das Aussehen deiner Webseite mit HTML und CSS anpassen. Das HTML für den maschinenlesbarer Feed kann man in der Datei `system/layouts/feed.html` anpassen, das CSS kann man im aktuellen Theme anpassen. [Weitere Informationen zu HTML und CSS](https://datenstrom.se/de/yellow/help/how-to-customise-html-and-css). 
+Du kannst das Aussehen deiner Webseite mit HTML und CSS anpassen. Das HTML für den maschinenlesbarer Feed kann man in der Datei `system/layouts/feed.html` anpassen, das CSS kann man im aktuellen Theme anpassen. [Weitere Informationen zu HTML und CSS](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#wie-man-html-und-css-anpasst).
 
 ## Beispiele
 
@@ -47,8 +47,8 @@ Inhaltsdatei mit Link zum Feed, von einem bestimmter Autor:
     esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt 
     in culpa qui officia deserunt mollit anim id est laborum.
     
-    [Letzte Änderungen von Datenstrom anzeigen](/feed/author:datenstrom/). 
-    [RSS-Feed für Datenstrom](/feed/author:datenstrom/page:feed.xml).
+    [Letzte Änderungen von Anna Svensson anzeigen](/feed/author:anna-svensson/). 
+    [RSS-Feed für Anna Svensson](/feed/author:anna-svensson/page:feed.xml).
 
 Inhaltsdatei mit Link zum Feed, mit einen bestimmten Tag:
 
