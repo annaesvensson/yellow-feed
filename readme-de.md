@@ -86,7 +86,7 @@ Inhaltsdatei mit ungelisteter Seite:
     ---
     Diese Seite ist im Feed nicht sichtbar.
 
-Verschiedene Arten von Feeds in den Einstellungen festlegen:
+Verschiedene Arten von Feeds in den Systemeinstellungen festlegen:
 
 ```
 FeedRecentChanges: auto

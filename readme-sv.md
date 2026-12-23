@@ -86,7 +86,7 @@ Innehållsfil med olistad sida:
     ---
     Den här sidan är inte synlig i feeden.
 
-Konfigurera olika typer av feed i inställningar:
+Konfigurera olika typer av feed i systeminställningar:
 
 ```
 FeedRecentChanges: auto

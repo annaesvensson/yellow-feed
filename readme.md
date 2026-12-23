@@ -87,7 +87,7 @@ Content file with unlisted page:
     This page is not visible in the feed.
 
 
-Configuring different types of feeds in the settings:
+Configuring different types of feeds in the system settings:
 
 ```
 FeedRecentChanges: auto
